@@ -1,0 +1,36 @@
+{
+  "@context": "https://ofn.gov.cz/dcat-ap-cz-otevřená-data/2026-09-23/datová-sada/kontext.jsonld",
+  "iri": "https://raw.githubusercontent.com/lukas-linhart42/lkod-min-TEST/main/datové-sady/SON-2026-11.jsonld",
+  "typ": "Datová sada",
+  "název": { "cs": "Soutěže o návrh – měsíc 2026-11" },
+  "popis": { "cs": "Data o soutěžích o návrh evidovaných v Registru veřejných zakázek za listopad 2026. Uzavřená sada, obsah se nemění." },
+  "poskytovatel": "https://rpp-opendata.egon.gov.cz/odrpp/zdroj/orgán-veřejné-moci/66002222",
+  "téma": ["http://publications.europa.eu/resource/authority/data-theme/ECON"],
+  "periodicita_aktualizace": "http://publications.europa.eu/resource/authority/frequency/NEVER",
+  "klíčové_slovo": { "cs": ["veřejné zakázky", "finance"], "en": ["finance"] },
+  "prvek_rúian": ["https://linked.cuzk.cz/resource/ruian/stat/1"],
+  "časové_pokrytí": { "typ": "Časový interval", "začátek": "2026-11-01", "konec": "2026-11-30" },
+  "kontaktní_bod": { "typ": "Organizace", "e-mail": "nejakyTescoMAilPripadneOpendata@mmr.cz" },
+  "dokumentace": "https://<adresa dokumentace>/v3/index.html",
+  "právní_předpis": ["https://www.e-sbirka.cz/eli/cz/sb/1999/106/2025-08-19"],
+  "distribuce": [
+    {
+      "iri": "https://raw.githubusercontent.com/lukas-linhart42/lkod-min-TEST/main/datové-sady/SON-2026-11.jsonld/distribuce/0",
+      "typ": "Distribuce",
+      "název": { "cs": "JSON soubor s soutěžemi o návrh za 2026-11" },
+      "podmínky_užití": {
+        "typ": "Specifikace podmínek užití",
+        "autorské_dílo": "https://data.gov.cz/podmínky-užití/neobsahuje-autorská-díla/",
+        "databáze_jako_autorské_dílo": "https://data.gov.cz/podmínky-užití/není-autorskoprávně-chráněnou-databází/",
+        "databáze_chráněná_zvláštními_právy": "https://data.gov.cz/podmínky-užití/není-chráněna-zvláštním-právem-pořizovatele-databáze/",
+        "osobní_údaje": "https://data.gov.cz/podmínky-užití/neobsahuje-osobní-údaje/"
+      },
+      "přístupové_url": "https://<adresa dokumentace>/data/v3/2026/SON-2026-11.json",
+      "soubor_ke_stažení": "https://<adresa dokumentace>/data/v3/2026/SON-2026-11.json",
+      "formát": "http://publications.europa.eu/resource/authority/file-type/JSON",
+      "typ_média": "http://www.iana.org/assignments/media-types/application/json",
+      "schéma": "https://<adresa dokumentace>/v3/schema/SON.json",
+      "právní_předpis": ["https://www.e-sbirka.cz/eli/cz/sb/1999/106/2025-08-19"]
+    }
+  ]
+}
